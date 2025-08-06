@@ -1,0 +1,63 @@
+ body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 2em auto;
+  background: white;
+  padding: 2em;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+form, #searchInput {
+  display: flex;
+  gap: 0.5em;
+  margin-bottom: 1em;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 0.5em 1em;
+  background-color: #007bfc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005ecb;
+}
+
+.contact {
+  padding: 1em;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 0.8em;
+  background-color: #fafafa;
+}
+
+.contact button {
+  margin-top: 0.5em;
+  background-color: #dc3545;
+}
+
+.contact button:hover {
+  background-color: #b52a36;
+}
